@@ -14,10 +14,7 @@ jobs:
       contents: read
       issues: write
     steps:
-      - name: Check out the repository
-        uses: actions/checkout@v7
-
       - name: Run Labeler
-        uses: crazy-max/ghaction-github-labeler@v6.0.0
+        uses: crazy-max/ghaction-github-labeler@v7.0.0
         with:
           skip-delete: true
