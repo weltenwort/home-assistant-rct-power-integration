@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Hilfe zur Einrichtung findest du hier: {repo_url}",
+        "data": {
+          "model": "Modell",
+          "hostname": "Hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "connect": "Verbindung zu {hostname}:{port} fehlgeschlagen."
+    },
+    "abort": {
+      "single_instance_allowed": "Es ist nur eine Instanz zulässig."
+    }
+  },
+  "options": {
+    "step": {
+      "user": {
+        "data": {
+          "objects": "Aktivierte Objekte",
+          "scan_interval": "Abfrageintervall"
+        }
+      }
+    }
+  }
+}
